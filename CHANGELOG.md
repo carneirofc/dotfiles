@@ -8,6 +8,10 @@ and this project follows [Conventional Commits](https://www.conventionalcommits.
 ## [Unreleased]
 
 ### Changed
+- **docs**: every `AGENTS.md` keeps only constraints the code does not show.
+- **claude**: the global `CLAUDE.md` and `AGENTS.md` forbid code comments.
+  `CLAUDE.md` takes over the rules already installed in `~/.claude`, and
+  `AGENTS.md` drops the hierarchy template for a few lines.
 - **kde**: Hermes Kvantum tabs look like tabs instead of centered buttons.
   `kvantum-hermes.py` replaces KvFlat's `tab-*` and `floating-tab-*`
   (document-mode, e.g. Dolphin) elements with flat joined tabs (rounded top,
