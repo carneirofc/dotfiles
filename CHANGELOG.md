@@ -106,6 +106,7 @@ and this project follows [Conventional Commits](https://www.conventionalcommits.
   `fzf`, `bat`, `git`) and `ttf-jetbrains-mono-nerd`; every feature installs
   its own packages. CachyOS-only packages (powerlevel10k, rounded corners) are
   optional and skipped where they'd need the AUR.
+- **docs**: the README starts with badges.
 
 ### Changed
 - **zellij**: one config for Linux and Windows in `common/zellij/`, replacing

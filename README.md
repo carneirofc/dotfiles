@@ -1,5 +1,9 @@
 # Dotfiles
 
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+
 My public dotfiles, organized so a single repo can configure Windows, my Linux
 machines (CachyOS laptop and desktop; any Arch-based distro works), and any
 cross-platform tooling that lives in between.
